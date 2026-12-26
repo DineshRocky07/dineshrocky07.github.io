@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dinesh T · AI engineering & Python automation · Chennai</title>
+<title>Dinesh T · AI engineering &amp; Python automation · Chennai</title>
 <meta name="description" content="Freelance AI engineering by Dinesh T. Try interactive examples of document processing, SQL reporting and LLM cost analysis.">
 <meta name="theme-color" content="#191839">
-<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script><script src="showcase.js" defer></script>
 </head>
 <body id="home">
 <header>
@@ -13,15 +13,74 @@
 <a href="#work">Projects</a><a href="#services">Services</a><a class="git" href="https://github.com/DineshRocky07">GitHub ↗</a><a class="outline" href="#contact">Let’s talk ↗</a></nav>
 <div class="hero wrap">
 <div class="label"><span></span> Open to freelance work &nbsp; / &nbsp; Chennai, India</div>
-<h1>AI tools for the work<br>you <em>do on repeat.</em></h1>
-<p>I’m Dinesh, also known as Rocky. I build Python tools that turn documents into data, answer reporting questions and automate routine checks.</p>
-<div class="actions"><a class="cta" href="#work">Try the demos ↓</a><a href="#contact">Discuss a project ↗</a></div>
+<h1>I build AI tools for<br><em>documents &amp; data.</em></h1>
+<p>I&rsquo;m Dinesh, also known as Rocky. I help teams find answers in long documents, turn spreadsheets into dashboards and automate repetitive checks with Python.</p>
+<div class="actions"><a class="cta" href="#work">Explore my work ↓</a><a href="#contact">Discuss a project ↗</a></div>
 </div>
 <div class="coast"><img src="shore.gif" alt="A pixel art train crosses the Chennai coast at sunset beside a lighthouse"><button id="motion" aria-label="Hide animated landscape">Ⅱ</button></div>
 </header>
 <main>
 <section id="work" class="wrap">
-<div class="label">01 / Selected work</div><h2>Try a workflow.</h2>
+<div class="label">01 / Featured projects</div>
+<h2>Two tools, <em>up close.</em></h2>
+<div class="features">
+<article id="oneclick">
+<div class="scene data">
+<div class="window">
+<div class="bar"><b>▥</b> OneClick <span>Sample CSV</span></div>
+<div class="metric">Weekly orders <strong>1,284</strong></div>
+<div class="bars" aria-hidden="true"><span style="height:28%"></span><span style="height:46%"></span><span style="height:39%"></span><span style="height:68%"></span><span style="height:53%"></span><span style="height:82%"></span><span style="height:100%"></span></div>
+<div class="days">MON TUE WED THU FRI SAT SUN</div>
+</div></div>
+<div class="caption"><small>01 / Data visualization</small>
+<h3>OneClick AI Dashboard</h3>
+<p>Turn a CSV into interactive charts without writing a query. Let AI suggest which columns to compare, then choose the charts you want to explore.</p>
+<div class="tech">Python · Streamlit · Plotly</div>
+<div class="links"><a href="https://auto-analysis-log.streamlit.app/">Launch app ↗</a><button data-open="csvDemo">Try sample</button><a href="https://github.com/DineshRocky07/Auto-Analysis-Log">Code ↗</a></div></div>
+</article>
+<article id="law">
+<div class="scene legal">
+<div class="window">
+<div class="bar"><b>§</b> Law Bot <span>V1 / Example</span></div>
+<div class="chat">Where can I find the section on theft?</div>
+<div class="answer"><strong>BNS 2023</strong><br>Search for matching passages and check the cited section.</div>
+</div>
+</div>
+<div class="caption"><small>02 / Document search</small>
+<h3>Law Bot V1</h3>
+<p>Finding one section in a long statute can mean pages of scrolling. Law Bot searches the Bharatiya Nyaya Sanhita and links answers to the passages it retrieves.</p>
+<div class="tech">Python · Gemini · Pinecone · LangChain</div>
+<div class="links"><button data-open="lawDemo">View walkthrough →</button><a href="https://github.com/DineshRocky07/Rag_CHATBOT">Code ↗</a></div></div>
+</article>
+</div>
+<dialog id="lawDemo" aria-labelledby="lawTitle">
+<form method="dialog"><button aria-label="Close walkthrough">×</button></form>
+<small>Law Bot V1 / Walkthrough</small>
+<h3 id="lawTitle">How a question becomes a search</h3>
+<p>“Where does the BNS discuss theft?”</p>
+<ol>
+<li><strong>Represent the question</strong><p>Gemini turns the question into numbers that represent its meaning.</p></li>
+<li><strong>Retrieve passages</strong><p>Pinecone looks for nearby matches among the indexed BNS passages.</p></li>
+<li><strong>Check the source</strong><p>The assistant uses those passages to draft a reply. Open the cited section and compare it with the original text.</p></li>
+</ol>
+<p>This example illustrates the workflow. It does not run a legal query or provide legal advice.</p>
+<a href="https://github.com/DineshRocky07/Rag_CHATBOT/blob/main/image.png">See the original interface ↗</a>
+</dialog>
+<dialog id="csvDemo" aria-labelledby="csvTitle">
+<form method="dialog"><button aria-label="Close explorer">×</button></form>
+<small>OneClick / Browser demo</small>
+<h3 id="csvTitle">CSV explorer</h3>
+<p>Use the sample or open a comma-separated file up to 1 MB. Processing stays on this device. This version uses no AI.</p>
+<label for="upload">Choose CSV</label><input type="file" id="upload" accept=".csv,text/csv">
+<button id="restore">Restore sample</button>
+<div class="selectors"><label>Group by<select id="group"></select></label><label>Measure<select id="value"></select></label></div>
+<p role="status" id="message"></p>
+<div id="chart"></div>
+</dialog>
+</section>
+<section class="wrap" id="playground">
+<div class="label">02 / Browser lab</div><h2>Try a workflow.</h2>
+
 <p>These small demos run in your browser with sample data. The full Python projects run separately.</p>
 <div class="tabs" role="group" aria-label="Choose a demo">
 <button aria-pressed="true">Document extraction</button><button aria-pressed="false">SQL reporting</button><button aria-pressed="false">LLM cost check</button></div>
@@ -47,11 +106,11 @@ Currency: INR</textarea>
 </div>
 <h3 class="more">More projects</h3>
 <div id="list"></div>
-<details><summary>Learning labs &amp; earlier work</summary><div id="labs"></div></details>
+<details><summary>Other projects &amp; learning labs</summary><div id="labs"></div></details>
 <a class="all" href="https://github.com/DineshRocky07?tab=repositories">Browse all repositories ↗</a>
 </section>
 <section id="services"><div class="wrap">
-<div class="label">02 / Freelance services</div><h2>Start with one task.</h2>
+<div class="label">03 / Freelance services</div><h2>Start with one task.</h2>
 <div class="grid">
 <div><small>01 / Documents</small><h3>PDF data extraction</h3><p>Send a redacted sample and a list of fields. I’ll build an export to CSV or JSON that flags missing values for review.</p></div>
 <div><small>02 / Reporting</small><h3>Data dashboards</h3><p>Bring one recurring business question. I’ll turn it into a report with a chart and the SQL behind the numbers.</p></div>
@@ -61,7 +120,7 @@ Currency: INR</textarea>
 </div></section>
 </main>
 <footer id="contact"><div class="wrap">
-<div class="label">03 / Contact</div>
+<div class="label">04 / Contact</div>
 <h2>What’s slowing you down?</h2>
 <p>Tell me what you do manually, how often you do it and what a good result looks like. Keep sensitive data out of your first message.</p>
 <div class="actions"><a class="cta" href="mailto:dineshofficialkd@gmail.com?subject=Project%20inquiry&amp;body=Manual%20task%3A%0AFrequency%3A%0AExpected%20result%3A%0ATimeline%3A">Email Dinesh ↗</a><a href="https://www.linkedin.com/in/dineshofficial07/">LinkedIn ↗</a><a href="https://github.com/DineshRocky07">GitHub ↗</a></div>

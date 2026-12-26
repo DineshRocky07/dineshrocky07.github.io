@@ -46,16 +46,14 @@ tabs.forEach((tab,i) => {
 tabs[0].click();
 
 const work = [
- ['Affiliate automation','Offline tests','Checks campaign eligibility before previewing a Telegram post. The report documents 55 offline tests.','affiliate-automation-public/blob/main/VERIFICATION.md'],
  ['RockyLM','Experiment','A tiny Transformer trained from scratch. See how a change in wording breaks a memorized reply.','rockylm/tree/main/v5'],
  ['VoidLaw V2','Design','A legal search project exploring how to flag answers with insufficient evidence.','VoidLaw-V2'],
  ['VOID AI Assistant','In progress','Local conversation with Ollama, with tool routing and permission checks in development.','void-ai-assistant'],
  ['Cursor Agent Lab','Practice','Browser automation and a local tracker for job applications.','cursor-agent-lab'],
- ['Auto Analysis Log','Source','Explore a CSV file with interactive Plotly charts.','Auto-Analysis-Log'],
  ['Focus OS','Live site','A personal task tracker for planning daily work.','https://dineshrocky07.github.io/focus-os/']
 ];
 const labs = [
- ['Legal RAG V1','Prototype','Retrieve passages from legal documents.','Rag_CHATBOT'],
+ ['Affiliate automation','Offline tests','Checks campaign eligibility before previewing a Telegram post. The report documents 55 offline tests.','affiliate-automation-public/blob/main/VERIFICATION.md'],
  ['LangGraph','Lab','State, routing and agent loops.','langgraph-learning'],
  ['LangChain','Lab','Tool calls and retrieval.','LangChain--Agentic-AI'],
  ['MCP','Lab','Connecting models to tools.','mcp-learning-lab'],
