@@ -1,13 +1,4 @@
 const $ = id => document.getElementById(id);
-const coast = document.querySelector('.coast');
-function landscape(show) {
-  coast.querySelector('img').hidden = !show;
-  $('motion').textContent = show ? 'Ⅱ' : '▶';
-  $('motion').ariaLabel = (show ? 'Hide' : 'Show') + ' animated landscape';
-}
-landscape(!matchMedia('(prefers-reduced-motion: reduce)').matches);
-$('motion').onclick = () => landscape(coast.querySelector('img').hidden);
-
 const employees = [['Design','Chennai'],['Support','Kochi'],['Design','Kochi'],['Sales','Chennai'],['Sales','Chennai'],['Sales','Chennai']];
 $('rows').textContent = employees.map(row => row.join(' / ')).join('\n');
 const demos = [
@@ -46,6 +37,7 @@ tabs.forEach((tab,i) => {
 tabs[0].click();
 
 const work = [
+ ['Multi-tool AI Assistant','Lab','Connect a weather lookup to a calculator.','ai-engineering-labs/tree/main/02-multi-tool'],
  ['RockyLM','Experiment','A tiny Transformer trained from scratch. See how a change in wording breaks a memorized reply.','rockylm/tree/main/v5'],
  ['VoidLaw V2','Design','A legal search project exploring how to flag answers with insufficient evidence.','VoidLaw-V2'],
  ['VOID AI Assistant','In progress','Local conversation with Ollama, with tool routing and permission checks in development.','void-ai-assistant'],
